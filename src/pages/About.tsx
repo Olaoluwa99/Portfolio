@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 const About: React.FC = () => {
 
     const skills = {
-        "Mobile Engineering": ["Android", "Kotlin", "Jetpack Compose", "Flutter", "Dart", "Clean Architecture", "Modularization"],
+        "Android Development": ["Android", "Kotlin", "Jetpack Compose", "Flutter", "Dart", "Clean Architecture", "Modularization"],
         "System Design": ["Offline-First", "Local-First Sync", "GraphQL", "REST APIs", "CI/CD Pipelines", "Firebase"],
         "Tools & Environment": ["Git", "Figma", "Android Studio", "VS Code", "Jira", "Linear"]
     };
@@ -30,7 +30,7 @@ const About: React.FC = () => {
                             Today, I apply those same principles to software engineering. Instead of concrete and steel, I build with Kotlin and Dart. But the core philosophy remains: <strong>build robust, scalable, and beautiful systems that stand the test of time.</strong>
                         </p>
                         <p>
-                            As a Senior Mobile Engineer, I specialize in crafting high-performance Android and Flutter applications. I bridge the gap between complex engineering challenges and intuitive user interfaces, ensuring that every line of code contributes to a seamless digital structure.
+                            As an Android Developer, I specialize in crafting high-performance Android and Flutter applications. I bridge the gap between complex engineering challenges and intuitive user interfaces, ensuring that every line of code contributes to a seamless digital structure.
                         </p>
                     </div>
                 </motion.div>
@@ -44,7 +44,7 @@ const About: React.FC = () => {
 
                 <div className="mb-12">
                     <div className="flex flex-col md:flex-row md:items-center justify-between mb-4">
-                        <h3 className="text-2xl font-bold text-slate-900">Giftcard8 | Senior Android Developer</h3>
+                        <h3 className="text-2xl font-bold text-slate-900">Giftcard8 | Android Developer</h3>
                         <span className="font-mono text-slate-500 text-sm">Remote</span>
                     </div>
                     <div className="space-y-4 text-slate-600 leading-relaxed">

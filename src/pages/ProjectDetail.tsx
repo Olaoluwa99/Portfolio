@@ -150,9 +150,34 @@ const ProjectDetail: React.FC = () => {
                                 )}
                             </div>
 
-                            <p className="text-slate-600 mb-10 text-lg leading-relaxed max-w-4xl">
+                            {/* Tech Stack Badges for Section */}
+                            {section.techStack && (
+                                <div className="flex flex-wrap gap-2 mb-6">
+                                    {section.techStack.map((tech) => (
+                                        <span key={tech} className="px-3 py-1 bg-slate-50 text-slate-600 font-mono text-xs rounded border border-slate-200">
+                                            {tech}
+                                        </span>
+                                    ))}
+                                </div>
+                            )}
+
+                            <p className="text-slate-600 mb-8 text-lg leading-relaxed max-w-4xl">
                                 {section.description}
                             </p>
+
+                            {/* Impact Section for Subsection */}
+                            {section.impact && (
+                                <div className="grid md:grid-cols-3 gap-6 mb-10">
+                                    {section.impact.map((item, index) => (
+                                        <div key={index} className="bg-slate-50 p-5 rounded-lg border border-slate-100">
+                                            <h3 className="text-base font-bold text-slate-900 mb-1">{item.title}</h3>
+                                            <p className="text-slate-600 text-sm leading-snug">
+                                                {item.desc}
+                                            </p>
+                                        </div>
+                                    ))}
+                                </div>
+                            )}
 
                             {/* Gallery */}
                             {renderGallery(section.images)}

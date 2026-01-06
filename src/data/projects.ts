@@ -27,6 +27,8 @@ export interface ProjectSection {
     description: string;
     images: string[];
     playStoreUrl?: string | null;
+    techStack?: string[];
+    impact?: { title: string; desc: string }[];
 }
 
 export interface Project {
@@ -50,7 +52,7 @@ export const projects: Project[] = [
         title: "Giftcard8 Ecosystem",
         tagline: "Fintech Platform Ecosystem Serving 1M+ Users",
         category: "Android Environment",
-        videoUrl: "https://www.youtube.com/embed/yaxU7WVCNHg",
+        videoUrl: null,
         githubUrl: "https://github.com/Olaoluwa99",
         playStoreUrl: null, // Subsections have their own
         techStack: ["Kotlin", "Jetpack Compose", "Modular Arch", "Biometrics", "Dagger-Hilt"],
@@ -64,58 +66,77 @@ export const projects: Project[] = [
         sections: [
             {
                 title: "Giftcard8",
-                role: "Redesigning with Compose",
-                description: "Led the complete redesign and migration of the legacy XML/Java codebase to a modern, modular Jetpack Compose architecture. This modernization significantly improved developer velocity and UI consistency.",
+                role: "Android Developer",
+                description: "Spearheaded the complete migration of the codebase from Java/XML to Kotlin and Jetpack Compose, significantly reducing technical debt and improving UI rendering performance. Engineered a robust multi-currency withdrawal system supporting USDT and cross-border transactions across various African nations. Optimized data handling for a user base of 1M+, implementing advanced pagination on the Home Screen which reduces data load latency.",
                 images: [gc1, gc2, gc3, gc4],
-                playStoreUrl: "https://play.google.com/store/apps/details?id=com.yihua.giftcard"
+                playStoreUrl: "https://play.google.com/store/apps/details?id=com.yihua.giftcard",
+                techStack: ["Kotlin", "Jetpack Compose", "Java Migration"],
+                impact: [
+                    { title: "Migration", desc: "Complete migration from Java/XML to Kotlin/Compose." },
+                    { title: "1M+ Users", desc: "Optimized performance for a massive user base." },
+                    { title: "Trading", desc: "Developed custom interactive charting components." }
+                ]
             },
             {
                 title: "RegiftMe",
-                role: "From Scratch to Deployment",
-                description: "Engineered this e-commerce application entirely from concept to production (10k+ users). Established the Clean Architecture + MVVM standards that became the blueprint for the entire engineering team.",
+                role: "Android Developer (Greenfield)",
+                description: "Architected and developed the application from scratch using modern Clean Architecture principles, ensuring scalability from Day 1. Managed the complete deployment pipeline and handled all compliance requirements. Implemented a unified authentication system combining Biometric security with federated Social Login. Designed a 'Lucky Draw' gamification module to drive engagement.",
                 images: [rg1, rg2, rg3],
-                playStoreUrl: "https://play.google.com/store/apps/details?id=com.regiftme.app"
+                playStoreUrl: "https://play.google.com/store/apps/details?id=com.regiftme.app",
+                techStack: ["Kotlin", "Jetpack Compose", "Clean Architecture"],
+                impact: [
+                    { title: "Greenfield", desc: "Built from scratch to production launch." },
+                    { title: "Security", desc: "Biometric & Federated Auth implementation." },
+                    { title: "Engagement", desc: "Gamification module drove user retention." }
+                ]
 
             },
             {
                 title: "ValueSwap",
-                role: "Feature Integration & Bug Fixes",
-                description: "Focused on stabilizing the application by resolving critical memory leaks (achieving 99.9% crash-free sessions) and implementing complex new features like real-time crypto charting.",
+                role: "Android Developer",
+                description: "Designed and implemented a comprehensive Rewards Wallet, creating a new value stream for users. Executed a strategic design revamp across core feature modules, enhancing visual consistency and UX. Collaborated closely with backend engineers in a remote agile environment.",
                 images: [vs1, vs2, vs3],
-                playStoreUrl: "https://play.google.com/store/apps/details?id=com.valueswap.app"
+                playStoreUrl: "https://play.google.com/store/apps/details?id=com.valueswap.app",
+                techStack: ["Kotlin", "XML/Compose", "Flow"],
+                impact: [
+                    { title: "Rewards", desc: "New Rewards Wallet system." },
+                    { title: "Revamp", desc: "Strategic design overhaul." },
+                    { title: "Collaboration", desc: "Remote agile team integration." }
+                ]
             }
         ]
     },
     {
         id: "siteboard",
         title: "SiteBoard",
-        tagline: "Intelligent Site Monitoring & AI Analytics",
+        tagline: "Construction Site Reporting & Management",
         category: "Flutter (Cross-Platform)",
-        videoUrl: "https://www.youtube.com/embed/M2vM3ZNrotU",
+        videoUrl: null,
         githubUrl: "https://github.com/Olaoluwa99/site_board",
         playStoreUrl: null,
-        techStack: ["Flutter", "BLoC", "Generative AI", "Hive DB", "fpdart", "Offline-First"],
-        description: "An intelligent, offline-first mobile dashboard for construction site monitoring and reporting.",
+        techStack: ["Flutter", "BLoC", "Offline-First", "Hive DB", "fpdart"],
+        description: "Built a mobile-first solution for small to medium-sized construction firms to manage daily logs, assign tasks, and track site progress. Improved communication between on-site and remote supervisors and reduced reporting overhead by 60%. Features inventory tracking for site items.",
         impact: [
-            { title: "Offline-First", desc: "Solves connectivity issues in remote areas using a 'local-first' sync engine (Hive DB)." },
-            { title: "AI Integration", desc: "Leverages Generative AI to convert raw site logs into executive daily summaries." },
-            { title: "Architecture", desc: "Built with BLoC and Clean Architecture for maintainability." }
+            { title: "Efficiency", desc: "Reduced reporting overhead by significantly." },
+            { title: "Inventory", desc: "Digital tracking of all site items and quantities." },
+            { title: "Communication", desc: "Bridged gap between on-site and remote teams." }
         ],
         images: [sb1, sb2, sb3, sb4]
     },
     {
         id: "tailor",
         title: "TailoR Ai",
-        tagline: "ATS Resume Expert",
-        category: "Android Utility",
-        videoUrl: "https://www.youtube.com/embed/uaI4JRwX3zo",
+        tagline: "ATS-Ready Resume Generator",
+        category: "Android Utility & Python Automation",
+        videoUrl: null,
         githubUrl: null,
         playStoreUrl: "https://play.google.com/store/apps/details?id=com.easit.tailor",
-        techStack: ["Android", "XML", "PDF Generation", "OpenPDF", "File System"],
-        description: "An advanced resume builder designed to generate ATS-compliant PDF documents dynamically.",
+        techStack: ["Android", "Python", "Telegram Bot", "SOLID", "Cloud DB"],
+        description: "Developed and maintained TailoR AI, an ATS-ready resume and cover letter generator app with over 1,000 downloads within 8 months. Engineered a custom Telegram bot using Python to automate job parsing and formatting, resulting in a 70% reduction in manual content updates.",
         impact: [
-            { title: "User Value", desc: "Helps users bypass automated resume filters with pixel-perfect formatting." },
-            { title: "PDF Engine", desc: "Built a custom PDF generation engine using Kotlin and OpenPDF." }
+            { title: "Adoption", desc: "Over 1,000 downloads in 8 months." },
+            { title: "Automation", desc: "Telegram bot reduced manual updates by 70%." },
+            { title: "Quality", desc: "Applied SOLID principles, reducing onboarding time by 50%." }
         ],
         images: [tr1, tr2, tr3, tr4]
     }

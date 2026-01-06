@@ -3,7 +3,7 @@ import { projects } from '../data/projects';
 import ProjectCard from '../components/project/ProjectCard';
 import { motion } from 'framer-motion';
 
-import profileImg from '../assets/profile_cartoon.png';
+import profileImg from '../assets/profile_real.jpg';
 
 const Home: React.FC = () => {
     return (
@@ -17,7 +17,7 @@ const Home: React.FC = () => {
                     className="max-w-2xl flex-1"
                 >
                     <div className="inline-block px-3 py-1 mb-6 border border-blueprint-blue/30 bg-blueprint-blue/5 text-blueprint-blue rounded-full text-xs font-mono tracking-widest uppercase">
-                        Senior Mobile Engineer
+                        Android Developer
                     </div>
                     <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight text-slate-900">
                         Olaoluwa Daniel Odewale
