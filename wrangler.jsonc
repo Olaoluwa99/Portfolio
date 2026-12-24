@@ -1,0 +1,12 @@
+{
+  "account_id": "5d7f1163a4406fb4c2cb16e6bf63716c",
+  "name": "olaoluwa-portfolio",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "olaoluwa.easeittech.com", "custom_domain": true }
+  ]
+}
